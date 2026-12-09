@@ -4,7 +4,7 @@ bandit==1.9.4
 coverage==7.13.5
 pip-audit==2.10.1
 pip-tools==7.6.2
-pip==26.2.1
+pip==26.3
 setuptools==84.1.0
 urllib3==2.8.0
 
